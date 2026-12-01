@@ -3,7 +3,7 @@ name = "types-editor"
 version = "0.7.0"
 description = "DayZ economy type files editor"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [
     { name = "Flet developer", email = "you@example.com" }
 ]
@@ -38,7 +38,7 @@ asyncio_mode = "auto"
 testpaths = ["tests"]
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.11"
 strict = true
 ignore_missing_imports = true
 follow_imports = "skip"
